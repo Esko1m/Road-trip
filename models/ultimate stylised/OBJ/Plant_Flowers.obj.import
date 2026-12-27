@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dvfmbjp6yst12"
+path="res://.godot/imported/Plant_Flowers.obj-bcc6877f588a8aed33967d9332ce52ee.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Plant_Flowers.obj-bcc6877f588a8aed33967d9332ce52ee.mesh"]
+
+source_file="res://models/ultimate stylised/OBJ/Plant_Flowers.obj"
+dest_files=["res://.godot/imported/Plant_Flowers.obj-bcc6877f588a8aed33967d9332ce52ee.mesh", "res://.godot/imported/Plant_Flowers.obj-bcc6877f588a8aed33967d9332ce52ee.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

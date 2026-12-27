@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cd0q0kvpij6wk"
+path="res://.godot/imported/Clover_2.obj-7e9d2eb7f857eaa703d3ff5ea5829548.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Clover_2.obj-7e9d2eb7f857eaa703d3ff5ea5829548.mesh"]
+
+source_file="res://models/Stylized Nature MegaKit[Standard]/OBJ/Clover_2.obj"
+dest_files=["res://.godot/imported/Clover_2.obj-7e9d2eb7f857eaa703d3ff5ea5829548.mesh", "res://.godot/imported/Clover_2.obj-7e9d2eb7f857eaa703d3ff5ea5829548.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

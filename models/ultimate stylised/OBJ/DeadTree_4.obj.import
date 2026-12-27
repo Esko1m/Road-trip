@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dii2hie7s5nqw"
+path="res://.godot/imported/DeadTree_4.obj-e2bba465dcf372c43fa980608558d34f.mesh"
+
+[deps]
+
+files=["res://.godot/imported/DeadTree_4.obj-e2bba465dcf372c43fa980608558d34f.mesh"]
+
+source_file="res://models/ultimate stylised/OBJ/DeadTree_4.obj"
+dest_files=["res://.godot/imported/DeadTree_4.obj-e2bba465dcf372c43fa980608558d34f.mesh", "res://.godot/imported/DeadTree_4.obj-e2bba465dcf372c43fa980608558d34f.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false
